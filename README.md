@@ -2,6 +2,8 @@
 
 Site vitrine immersif et non officiel consacré à Starship V3, inspiré de l'affiche « Limited 02 · Starship V3 » d'Arte Collective.
 
+**🚀 Voir le site en ligne : [melvinvallot.github.io/starship_V3](https://melvinvallot.github.io/starship_V3/)**
+
 ## Contenu
 - **Affiche** : fusée 3D en acier inoxydable (Three.js), « 3 » chromé irisé, annotations qui suivent le modèle, version noire ou blanche.
 - **Anatomie** : visite guidée en 11 étapes, de la coiffe aux 33 Raptor 3, caméra pilotée par le défilement.
